@@ -1,6 +1,6 @@
 # Where the laws agree and differ
 
-Open when deciding which laws reach a product's customers, or comparing rights, deadlines, breach timings and staff-data scope. Checked 2026-11-28; re-verify first (SKILL.md, Laws change). Grades follow SKILL.md. UK cells rest on official guidance, because the UK statute was not read; every other cell with no grade was read in primary text. Not legal advice.
+Open when deciding which laws reach a product's customers, or comparing rights, deadlines, breach timings and staff-data scope. Checked 2026-11-28; re-verify first (SKILL.md, Laws change). Grades follow SKILL.md. UK cells were read in archived official copies of the statute on 2026-12-01, except the wording of Arts 22A-22D (official guidance); every other cell with no grade was read in primary text. Not legal advice.
 
 Contents: Rights · Deadlines · US state laws · Breach timings · Is staff data in scope? · Sector laws · EU AI Act · Transfers · Strictest common design
 
@@ -14,16 +14,16 @@ Contents: Rights · Deadlines · US state laws · Breach timings · Is staff dat
 | Erasure | Art. 17, exceptions in 17(3) | 1798.105, exceptions in (d) | Yes | s.12(3), 8(7) |
 | Restriction | Art. 18 | No | No | No |
 | Objection | Art. 21: processing on public task or legitimate interests (6(1)(e),(f)); direct marketing in 21(2) | Opt-out of sale or sharing | Opt-out of targeted ads, sale and profiling | Withdraw consent, s.6(4) |
-| Automated decisions | Art. 22. UK: Arts 22A-22D from 5 Feb 2026 (DUAA s.80; information, representations, human intervention, contest). Stricter limits stay for special-category data and for decisions resting on a recognised legitimate interest. Official guidance; the ICO's automated-decision guidance is a consultation draft | ADMT rules, Reg. 7200 onwards, from 1 Jan 2027 | Profiling opt-out | No |
+| Automated decisions | Art. 22. UK: Arts 22A-22D from 5 Feb 2026 (DUAA s.80, commenced by SI 2026/82 reg. 2; information, representations, human intervention, contest). Stricter limits stay for special-category data and for decisions resting on a recognised legitimate interest. The wording is from official guidance, the ICO's being a consultation draft | ADMT rules, Reg. 7200 onwards, from 1 Jan 2027 | Profiling opt-out | No |
 | Grievance, nomination | No | No | Appeal (see US state laws) | s.13 grievance (90 days, rule 14(3)); s.14 nomination |
 
 ## Deadlines
 
-| Step | GDPR | UK (from 5 Feb 2026; official guidance) | CCPA | Other US states | DPDP |
+| Step | GDPR | UK (from 5 Feb 2026) | CCPA | Other US states | DPDP |
 |---|---|---|---|---|---|
 | Acknowledge | No set time | No set time | 10 business days (Reg. 7021(a)) | No set time | No set time |
-| Answer | 1 month, plus 2 with reasons (Art. 12(3)) | Same, with "stop the clock" where a clarification is reasonably required: paused on the day clarification is asked, resumed the day after it arrives (UK GDPR Art. 12A; wording not read) | 45 days, plus 45 with notice (1798.130(a)(2)(A)) | Per state, usually 45 plus 45 | None for access, correction or erasure; grievances within 90 days |
-| Appeal or complaint | Complaint to the authority (Art. 12(4)) | The controller runs a complaints process: acknowledge within 30 days, keep the person updated, answer without undue delay (DPA 2018 ss.164A-164B, inserted by DUAA s.103, in force by 19 Jun 2026; wording not read). The person may still go to the regulator, which in practice first sends them to the controller | None for ordinary requests | Per state, usually 60 days | Board, after the grievance route (s.13(3)) |
+| Answer | 1 month, plus 2 with reasons (Art. 12(3)) | 1 month from the latest of: receipt, receipt of identity information asked for, payment of any fee; extendable by 2 months for complex or numerous requests, with notice and reasons within the first month. "Stop the clock": where the controller reasonably needs more information to identify what an access request covers, the days from asking to receiving it do not count (UK GDPR Art. 12A(5); inserted by DUAA s.76(3)) | 45 days, plus 45 with notice (1798.130(a)(2)(A)) | Per state, usually 45 plus 45 | None for access, correction or erasure; grievances within 90 days |
+| Appeal or complaint | Complaint to the authority (Art. 12(4)) | The controller makes complaining easy (for example an electronic form), acknowledges within 30 days, then without undue delay makes enquiries, keeps the person updated and gives the outcome (DPA 2018 s.164A, inserted by DUAA s.103, for complaints received from 19 Jun 2026). Regulations may require reporting complaint numbers (s.164B). Complaints to the regulator run under DPA 2018 s.165 (UK GDPR Art. 77 omitted); nothing in the Act lets the regulator refuse one not first raised with the controller, though in practice it sends people there first | None for ordinary requests | Per state, usually 60 days | Board, after the grievance route (s.13(3)) |
 | Keep the request record | Accountability, Art. 5(2) | Same | 24 months (Reg. 7101) | No set time | No set time |
 
 HIPAA, covered entities, from 19 Jul 2027 (45 CFR 164.524(b)(2) as amended 19 Nov 2026): access within 15 calendar days, one extension of up to 30 days in writing with the reason and a date. It covers health information in a designated record set; whether a product's records form part of one is **LAWYER**.
@@ -103,10 +103,10 @@ One design that meets every law above, where each law's strictest rule is taken:
 
 | Point | Strictest rule | From |
 |---|---|---|
-| Answer deadline | 1 month, extendable by 2 with reasons; paused while a reasonably required UK clarification is awaited | GDPR Art. 12(3); UK GDPR Art. 12A (official guidance) |
+| Answer deadline | 1 month, extendable by 2 with reasons; in the UK, paused while information reasonably needed to identify an access request's scope is awaited | GDPR Art. 12(3); UK GDPR Art. 12A |
 | Health access answer | 15 calendar days, one 30-day extension | HIPAA 164.524(b)(2), covered entities, from 19 Jul 2027 |
 | Acknowledgement | 10 business days | CCPA Reg. 7021(a) |
-| Complaint acknowledgement | 30 days | UK DPA 2018 s.164A (official guidance) |
+| Complaint acknowledgement | 30 days | UK DPA 2018 s.164A |
 | Request record | Kept 24 months, surviving the erasure it asked for | CCPA Reg. 7101, 7022(e) |
 | Restriction | Store-only flag per person | GDPR Art. 18 |
 | Staff data | In scope | GDPR, CCPA, DPDP |

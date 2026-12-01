@@ -61,7 +61,7 @@ Contents: Access and export · Erasure by the customer · Free-text correction a
 
 ## Privacy search (Must-have)
 
-**Laws:** GDPR Art. 15: a search of all IT and non-IT filing systems (EDPB Guidelines 01/2022 para 125); effort alone does not make a request excessive (para 188). UK since the Data (Use and Access) Act 2025: a "reasonable and proportionate" search (official guidance; no article number confirmed, so cite none). CCPA Reg. 7024(c): only data not searchable or reasonably accessible is excused, and the person is told which record types were not searched. DPDP s.11.
+**Laws:** GDPR Art. 15: a search of all IT and non-IT filing systems (EDPB Guidelines 01/2022 para 125); effort alone does not make a request excessive (para 188). UK: a "reasonable and proportionate" search (UK GDPR Art. 15(1A), inserted by DUAA s.78 and treated as in force from 1 Jan 2024; DPA 2018 s.180A(4) holds courts to the same limit). CCPA Reg. 7024(c): only data not searchable or reasonably accessible is excused, and the person is told which record types were not searched. DPDP s.11.
 
 **Fails when:** a colleague named a non-user in five records. The customer cannot find them: search matches record numbers only, and there is no person filter.
 
@@ -204,7 +204,7 @@ Every job skips held items and writes one counting audit row.
 
 **Laws:**
 - GDPR 12(3),(4): answer in 1 month, plus 2 with reasons; a refusal gives reasons and the right to complain.
-- UK: the clock stops while a clarification that is reasonably required is awaited (UK GDPR Art. 12A); the controller runs a complaints process, acknowledging within 30 days (DPA 2018 ss.164A-164B; official guidance).
+- UK: the month runs from the latest of receipt, identity information or fee, and stops while information the controller reasonably needs to identify what an access request covers is awaited (UK GDPR Art. 12A); the controller runs a complaints process that is easy to use, acknowledging within 30 days (DPA 2018 s.164A, complaints received from 19 Jun 2026).
 - CCPA Reg. 7021: acknowledge in 10 business days, answer in 45 plus 45; Reg. 7101: keep request records 24 months with listed fields; Reg. 7022(e): the record survives the deletion it asked for; Reg. 7063: authorised agents.
 - Other US states: answer and appeal deadlines per state (`jurisdictions.md`).
 - DPDP rule 14(3): grievances in 90 days; rule 14(1),(2): publish how to make a request.
@@ -212,7 +212,7 @@ Every job skips held items and writes one counting audit row.
 
 **Fails when:** a California employee asks to know their data; the customer cannot show when it arrived, that it acknowledged within 10 business days, or keep the 24-month record that survives the person's erasure.
 
-**Offer:** a register. Each entry: type (access, correction, erasure, restriction, objection, complaint, grievance, appeal); subject (a user, or an outside email); received date and jurisdiction; acknowledgement and answer clocks from that jurisdiction's rule, in calendar days, with extension and reason, paused for a UK clarification; verification steps; authorised agent with proof; outcome and basis of any denial. Kept 24 months outside ordinary erasure; visible to the privacy role; self-service deletion requests open an entry; a public form or a privacy mailbox lets non-users and ex-users in.
+**Offer:** a register. Each entry: type (access, correction, erasure, restriction, objection, complaint, grievance, appeal); subject (a user, or an outside email); received date and jurisdiction; acknowledgement and answer clocks from that jurisdiction's rule, in calendar days, with extension and reason, paused while UK clarification is awaited; verification steps; authorised agent with proof; outcome and basis of any denial. Kept 24 months outside ordinary erasure; visible to the privacy role; self-service deletion requests open an entry; a public form or a privacy mailbox lets non-users and ex-users in.
 
 | Option | Gets right | Costs |
 |---|---|---|
@@ -241,7 +241,7 @@ Every job skips held items and writes one counting audit row.
 
 ## Automated decisions (Should-have, LAWYER)
 
-**Laws:** CCPA regulations: "allocation or assignment of work for employees" is a significant decision (Reg. 7001(ddd)(4)(B)); ADMT is computation that replaces human decision-making (7001(e)); from 1 Jan 2027 (7200(b)) a pre-use notice (7220) and access to the ADMT (7222); no opt-out needed when used solely for allocating work and it "works for the business's purpose and does not unlawfully discriminate" (7221(b)(3)); inferring performance at work triggers a risk assessment (7150(b)(4)). GDPR Art. 22 needs a decision based solely on automated processing with a legal or similarly significant effect. UK: Arts 22A-22D replace Art. 22 from 5 Feb 2026, with stricter limits kept for special-category data and decisions resting on a recognised legitimate interest (official guidance; the ICO's is a consultation draft). **LAWYER** for both.
+**Laws:** CCPA regulations: "allocation or assignment of work for employees" is a significant decision (Reg. 7001(ddd)(4)(B)); ADMT is computation that replaces human decision-making (7001(e)); from 1 Jan 2027 (7200(b)) a pre-use notice (7220) and access to the ADMT (7222); no opt-out needed when used solely for allocating work and it "works for the business's purpose and does not unlawfully discriminate" (7221(b)(3)); inferring performance at work triggers a risk assessment (7150(b)(4)). GDPR Art. 22 needs a decision based solely on automated processing with a legal or similarly significant effect. UK: Arts 22A-22D replace Art. 22 from 5 Feb 2026 (DUAA s.80, commenced by SI 2026/82 reg. 2), with stricter limits kept for special-category data and decisions resting on a recognised legitimate interest (wording from official guidance; the ICO's is a consultation draft). **LAWYER** for both.
 
 **Fails when:** a California business turns on rule-based auto-assignment; from 2027 its staff are owed a pre-use notice and, on request, an explanation of how the logic decided for them.
 
@@ -300,7 +300,7 @@ Every job skips held items and writes one counting audit row.
 ## Children (Nice-to-have; Must-have if children are users)
 
 - GDPR Art. 8: 16, or as low as 13 by member-state law, only where consent is the basis and the service is offered directly to a child.
-- UK GDPR Art. 8(1): 13. DPA 2018 s.9 excludes preventive or counselling services (official guidance; statute not read).
+- UK GDPR Art. 8(1): 13; Art. 8(4) excludes preventive or counselling services (DPA 2018 s.9, cited for this in older guidance, was omitted on 31 Dec 2020). Since 29 Apr 2026, Art. 8(2A)-(2B) let the Secretary of State move the age anywhere from 13 to 16 by regulations; whether any have been made was not checked.
 - DPDP s.9: under 18, a parent's verifiable consent. A removal-of-difficulties order of 6 Oct 2026 (s.43) changed s.9(1); what it changed is **UNVERIFIED**.
 - COPPA: under 13 (scope not re-read); 2025 amendments (90 FR 16918, 22 Apr 2025) effective 23 Jun 2025, compliance by 22 Apr 2026, except safe-harbor duties due earlier (312.11(d)(1) and (g) six months, (d)(4) 90 days after publication). A written information security program is in the current text (312.8(b)). The amendments add separate parental consent before disclosure to third parties (312.5(a)(2)), a written retention policy with no indefinite retention (312.10), biometric and government identifiers as personal information (312.2), and a definition of "mixed audience".
 - FERPA (schools): 34 CFR 99.32 requires a record of disclosures.
