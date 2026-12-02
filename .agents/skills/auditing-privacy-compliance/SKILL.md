@@ -11,11 +11,11 @@ description: "Audits any software product against privacy law from its customer'
 
 ## Laws change: re-verify before relying on this
 
-The facts here were checked against the sources on 2026-11-28, and the UK statute points on 2026-12-01. Before using them:
+The facts here were checked against the sources on 2026-11-28, and the UK statute points on 2026-12-01 and 2026-12-02. Before using them:
 
 - Re-check every date in `references/dates-and-sources.md` that has passed since then or falls within the next year. Due after the check: CCPA automated-decision rules (1 Jan 2027), Oklahoma and Louisiana (1 Jan 2027), HIPAA Privacy Rule amendments (in force 19 Jan 2027, compliance 19 Jul 2027), Alabama (1 May 2027), India's DPDP main duties (13 May 2027), CCPA risk assessments for older processing (31 Dec 2027), Vermont (1 Jan 2028, unverified).
 - Check for US state privacy laws enacted since the check. New ones usually take effect in January.
-- Check pending rules: the HIPAA Security Rule rewrite was still a proposal on 2026-11-28. Check for UK regulations under UK GDPR Art. 8(2A) that move the child-consent age (possible since 29 Apr 2026).
+- Check pending rules: the HIPAA Security Rule rewrite was still a proposal on 2026-11-28. Check for UK regulations under UK GDPR Art. 8(2A) that move the child-consent age (possible since 29 Apr 2026), under Art. 8ZA on age checks, and under Art. 22D on automated decisions.
 - Check whether the open points in `references/dates-and-sources.md` have been closed.
 - Write the date of your check, and what changed, into the report.
 

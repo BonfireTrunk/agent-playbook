@@ -1,6 +1,6 @@
 # Where the laws agree and differ
 
-Open when deciding which laws reach a product's customers, or comparing rights, deadlines, breach timings and staff-data scope. Checked 2026-11-28; re-verify first (SKILL.md, Laws change). Grades follow SKILL.md. UK cells were read in archived official copies of the statute on 2026-12-01, except the wording of Arts 22A-22D (official guidance); every other cell with no grade was read in primary text. Not legal advice.
+Open when deciding which laws reach a product's customers, or comparing rights, deadlines, breach timings and staff-data scope. Checked 2026-11-28; re-verify first (SKILL.md, Laws change). Grades follow SKILL.md. UK cells were read in archived official copies of the statute on 2026-12-01 and 2026-12-02; every other cell with no grade was read in primary text. Not legal advice.
 
 Contents: Rights · Deadlines · US state laws · Breach timings · Is staff data in scope? · Sector laws · EU AI Act · Transfers · Strictest common design
 
@@ -14,7 +14,7 @@ Contents: Rights · Deadlines · US state laws · Breach timings · Is staff dat
 | Erasure | Art. 17, exceptions in 17(3) | 1798.105, exceptions in (d) | Yes | s.12(3), 8(7) |
 | Restriction | Art. 18 | No | No | No |
 | Objection | Art. 21: processing on public task or legitimate interests (6(1)(e),(f)); direct marketing in 21(2) | Opt-out of sale or sharing | Opt-out of targeted ads, sale and profiling | Withdraw consent, s.6(4) |
-| Automated decisions | Art. 22. UK: Arts 22A-22D from 5 Feb 2026 (DUAA s.80, commenced by SI 2026/82 reg. 2; information, representations, human intervention, contest). Stricter limits stay for special-category data and for decisions resting on a recognised legitimate interest. The wording is from official guidance, the ICO's being a consultation draft | ADMT rules, Reg. 7200 onwards, from 1 Jan 2027 | Profiling opt-out | No |
+| Automated decisions | Art. 22. UK: Arts 22A-22D from 5 Feb 2026 (DUAA s.80, commenced by SI 2026/82 reg. 2; information, representations, human intervention, contest). Special-category data needs explicit consent, or contract or law plus Art. 9(2)(g); none may rest on a recognised legitimate interest (22B) | ADMT rules, Reg. 7200 onwards, from 1 Jan 2027 | Profiling opt-out | No |
 | Grievance, nomination | No | No | Appeal (see US state laws) | s.13 grievance (90 days, rule 14(3)); s.14 nomination |
 
 ## Deadlines
