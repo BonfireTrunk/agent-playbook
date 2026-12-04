@@ -10,6 +10,7 @@ description: "Sets test discipline: scope, the unit, integration and end-to-end 
 - Write unit tests on functions and methods by default. They run with no live infrastructure: no database, cache, queue or network.
 - For integration, component or end-to-end tests, check the project's conventions first. If they do not say, ask the user which levels to write before writing any.
 - Sensible tests only: workflows, edge cases, positive and negative paths. No padding.
+- No tests for stored data the project's own code cannot write (`building-backends`, Validation, errors, auth).
 - Every test pins a behaviour that can regress: a transformation, a branch, a boundary, a contract with consequences. No field-passthrough checks, "does not crash" checks, defaults the language already guarantees, or the same logic through trivially different inputs. A table test is fine only when each row pins a distinct behaviour. Test count is not a quality signal. When a helper agent writes tests, state this rule in its brief and prune violations.
 - A test that asserts a constant equals the same literal written in the test is padding. Instead, move the decision (for example, mapping an error code to a message and a next step) into a pure helper and test the helper.
 - When a test needs a constant that is not accessible from the test (for example a limit declared private to its package or module), widen its visibility so the test can import it. Do not copy its number into the test; the test then follows the source.

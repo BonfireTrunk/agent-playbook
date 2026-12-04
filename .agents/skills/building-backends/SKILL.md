@@ -31,6 +31,7 @@ These rules hold in every language. The stack skills add mechanics only: `writin
 ## Validation, errors, auth
 
 - Validate in two layers. The schema at the edge checks shape, types and basic constraints. The service checks business rules (existence, uniqueness, state, cross-field, ownership). Never re-check in a service what the schema enforces.
+- Do not design, build, test or ask the user about stored data the project's own code cannot write, unless the user asks for it. Examples: a row someone edited by hand in the database, a bad row a backup restore brought back. Where code must still answer such a value, keep whatever simple answer exists. Values the code can write, such as those an older version stored or a concurrent write leaves, still count.
 - Services throw typed errors that carry a stable `errorCode`. One global handler maps them to status codes and a generic body. Database errors map in that handler too. Details and the table: `references/errors-and-responses.md`.
 - The client picks its message from `errorCode` (`building-frontends` relies on it), so a code is a contract: never rename or reuse one. Every error carries one. A refusal the UI must word differently gets its own code.
 - Handle each error once: return it or log it, not both. Log where it is finally mapped to a response or exit code.
