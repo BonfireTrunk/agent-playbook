@@ -40,6 +40,22 @@ report for the user: say it in chat.
 Text and diff match: mention every change of that kind, and describe nothing the diff does not
 contain.
 
+## Describe the change, never tell its story
+
+The text describes what the diff does. It is not an account of how the change came about, and
+not a news item about the project.
+
+- **Every sentence points at the diff:** what it changes, what was wrong there before, what the
+  reader must do about it, or how it was checked. A sentence about people, events, the project
+  or the session points at nothing in the diff: cut it.
+- **Facts about the code, not events.** Say what the code, the docs or the behaviour does after
+  the change, and what it did before when that is the reason for it. Not who did what, what
+  happened, when or in what order.
+- **The why is the defect or the gap the change closes,** in a sentence or two. Not the
+  incident, the report or the conversation that brought it to light; an issue link carries that.
+- **A limit is stated as a limit:** "Does not cover X". Not as a status report ("X is still
+  open", "X comes next").
+
 ## What stays out
 
 - **Anything with no bearing on the change:** release counts, registry or CI quotas, schedules,
@@ -48,6 +64,8 @@ contain.
   public link to an upstream bug or spec the change depends on is fine.
 - **The journey:** what was tried, how it was debugged, review rounds, "first I", "after
   discussion". Describe the final state.
+- **News:** how the work is going, what was found or decided, what is still open, "we have now
+  ...", "as of this week ...".
 - **References the reader cannot resolve:** "as discussed", "the above", "the previous commit",
   a chat or session link, a branch that will be deleted, a local or scratch path.
 - **Internal ids as a name** ("R5", "item 4", a plan step number) and session, agent or helper
@@ -141,4 +159,18 @@ three times, after 1 s, 5 s and 30 s, before it is marked failed.
 Breaking: `WEBHOOK_TIMEOUT_MS` now applies to each attempt, not to the whole delivery.
 
 Checked: `bun test src/webhooks` passes. Not tested against a live endpoint.
+```
+
+```text
+Story:   Customers reported missing webhooks on Monday. We traced it to the timeout, and
+         retries are now being rolled out.
+Change:  A webhook that timed out once was marked failed and never sent again. Delivery now
+         retries three times before it is marked failed.
+```
+
+```text
+News:    The export rework is half done. Streaming landed here; pagination is still open and
+         comes next.
+Change:  Exports stream rows instead of building the file in memory. Does not cover
+         pagination of the export list.
 ```
