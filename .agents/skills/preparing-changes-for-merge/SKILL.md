@@ -21,6 +21,7 @@ Running the checks themselves is `writing-tests`.
    diff against the same skills. A change to docs or other text only needs no review.
 4. **Answer.** Every finding is fixed or closed with a reason. Nothing is left silent.
 5. **Write.** Commit messages and the PR text say what changes, why, and how it was checked.
+   They describe the change; they never tell its story or report news about the project.
 6. **Open the PR** only as the user's rules for outward-facing actions allow.
 
 ## References

@@ -64,7 +64,7 @@ Global defaults for how the agent works. Project-specific rules live in each pro
 
 # Reviews, commit messages and PR descriptions
 
-- Say what the change does, why it is needed when that is not obvious, and how it was checked. Nothing else belongs; report the rest to the user in chat. Text a squash merge keeps is permanent history.
+- Say what the change does, why it is needed when that is not obvious, and how it was checked. Describe the change as facts about the code; never tell the story of how it came about or report news about the project. Nothing else belongs; report the rest to the user in chat. Text a squash merge keeps is permanent history.
 - Before opening a PR that changes code, a helper with a fresh context reviews the diff, and every finding is fixed or closed with a reason. A PR that changes only docs or other text needs no review.
 - Before reviewing a change, answering review findings, or writing or editing a commit message, a PR title or a PR description, use the `preparing-changes-for-merge` skill: how findings are reported, the cap on review rounds, what stays out of the text, titles that trigger a release, getting the text through the shell intact.
 
