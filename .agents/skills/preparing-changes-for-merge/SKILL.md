@@ -12,7 +12,7 @@ Running the checks themselves is `writing-tests`.
 ## The order
 
 1. **Check.** Run the repo's gates, unit and integration tests included (levels: `writing-tests`),
-   and keep their output. Only checks that really ran go into the text later.
+   and report their results to the user in chat.
 2. **Check against the skills.** Once the branch is complete, before opening its PR, check the
    whole branch against the skills that match what it touches, organisation and duplication
    first, and scan it for personal data such as home paths with a username. Not on every
@@ -20,8 +20,9 @@ Running the checks themselves is `writing-tests`.
 3. **Review.** Before opening a PR that changes code, a reviewer with a fresh context reviews the
    diff against the same skills. A change to docs or other text only needs no review.
 4. **Answer.** Every finding is fixed or closed with a reason. Nothing is left silent.
-5. **Write.** Commit messages and the PR text say what changes, why, and how it was checked.
-   They describe the change; they never tell its story or report news about the project.
+5. **Write.** Commit messages and the PR text say what changes and why.
+   They describe the change; they never tell its story, report news about the project, or list
+   what was checked.
 6. **Open the PR** only as the user's rules for outward-facing actions allow.
 
 ## References
