@@ -30,8 +30,6 @@ report for the user: say it in chat.
 
 - **What changes**, as behaviour, not as a list of edited lines. The diff already shows the lines.
 - **Why**, when the reason is not obvious from the change itself.
-- **How it was checked:** the commands really run and their result. Say plainly what failed,
-  what was skipped and what was not tested.
 - **What a reviewer or upgrader must know:** a behaviour change, a breaking change, a new
   dependency, a new secret or environment variable, a config change, a migration step.
 - **How to undo it**, when a plain revert is not enough: a migration that must be reversed, data
@@ -45,9 +43,9 @@ contain.
 The text describes what the diff does. It is not an account of how the change came about, and
 not a news item about the project.
 
-- **Every sentence points at the diff:** what it changes, what was wrong there before, what the
-  reader must do about it, or how it was checked. A sentence about people, events, the project
-  or the session points at nothing in the diff: cut it.
+- **Every sentence points at the diff:** what it changes, what was wrong there before, or what the
+  reader must do about it. A sentence about people, events, the project or the session points at
+  nothing in the diff: cut it.
 - **Facts about the code, not events.** Say what the code, the docs or the behaviour does after
   the change, and what it did before when that is the reason for it. Not who did what, what
   happened, when or in what order.
@@ -73,7 +71,10 @@ not a news item about the project.
 - **Self-attribution:** `Co-Authored-By` trailers, "Generated with ..." lines, tool signatures.
 - **Secrets, tokens, authorization codes and personal data.**
 - **Words attributed to the user** that they did not write.
-- **Unverified claims:** a guessed SHA, version, issue number or date; "tested" when nothing ran.
+- **Verification and checks:** commands run, test results, what was skipped or not tested.
+  Report check results to the user in chat; keep them out of commit messages, PR descriptions
+  and PR comments so internal decisions and local tooling are not exposed.
+- **Unverified claims:** a guessed SHA, version, issue number or date.
 - **Words that go stale:** "today", "currently", "latest", "new". Give the version or the date.
 - **Emojis, em-dashes, openers, praise and filler** ("This PR ...", "simply", "comprehensive").
 - **Details of an unreleased security fix** in a public repo. Describe the change neutrally and
@@ -157,8 +158,6 @@ A webhook that timed out once was marked failed and never sent again. Delivery n
 three times, after 1 s, 5 s and 30 s, before it is marked failed.
 
 Breaking: `WEBHOOK_TIMEOUT_MS` now applies to each attempt, not to the whole delivery.
-
-Checked: `bun test src/webhooks` passes. Not tested against a live endpoint.
 ```
 
 ```text

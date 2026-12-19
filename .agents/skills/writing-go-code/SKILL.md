@@ -60,7 +60,7 @@ Security, data and dependencies:
 - `net.JoinHostPort`, never `fmt.Sprintf("%s:%d")`.
 - `os.OpenRoot` (1.24+) for user-supplied paths.
 - Copy slices and maps at API boundaries. Returning an internal slice leaks aliasing.
-- Dependencies: latest stable, verified against the registry, pinned. Every new dependency needs the user's approval and a check that the standard library does not already cover it.
+- Dependencies: latest stable, pinned; check the standard library first and ask the user before adding a new one.
 
 Sibling skills (follow them, do not restate): `building-backends` (layers, validation, error codes, permissions, package layout, jobs, one owner per rule), `writing-tests`, `writing-database-code`, `securing-applications`.
 
