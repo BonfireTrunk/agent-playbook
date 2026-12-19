@@ -133,7 +133,7 @@ Default: pgx v5 via `pgxpool` plus sqlc with `sql_package: "pgx/v5"`. No ORM.
 - Store tests against a real Postgres are integration tests (`writing-tests` decides whether to write them). Build-tag them and use transaction-per-test for isolation.
 - Schema rules (status values, no CHECK, DEFAULT or triggers, unique-index approval, bigint ids, UTC) are in `writing-database-code`.
 
-Migrations: goose with embedded SQL (`//go:embed migrations/*.sql`, `goose.SetBaseFS`). One file per migration with `-- +goose Up` and `-- +goose Down`. Zero-pad versions (`00001_init.sql`) because sqlc reads them lexicographically. Expose `<app>-server migrate up` so self-hosters need no extra tool. In SaaS deploys run migrations as an explicit step, not on every instance boot. Alternatives already in use: tern (pgx-native), golang-migrate (needs paired up/down files).
+Migrations: goose with embedded SQL (`//go:embed migrations/*.sql`, `goose.SetBaseFS`). One file per migration with `-- +goose Up` and `-- +goose Down`. Zero-pad versions (`00001_init.sql`) because sqlc reads them lexicographically. Offer a migration subcommand on the server binary (such as `migrate`) so self-hosters need no extra tool. In SaaS deployments, schema migrations belong in a dedicated release step rather than on every instance boot. Alternatives already in use: tern (pgx-native), golang-migrate (needs paired up/down files).
 
 ## Configuration
 
