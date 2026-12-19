@@ -54,19 +54,16 @@ Global defaults for how the agent works. Project-specific rules live in each pro
 
 # Git
 
-- Work on a branch off the main branch. Commit each sensible work packet when it is done, never each edit or review finding; a small fix such as a typo joins the work it belongs to and gets its own commit only when it is the only change. Details: `preparing-changes-for-merge`.
+- Work on a branch off the main branch.
 - Push after a sensible chunk of committed work, not after every commit. Pull requests, force pushes and other remote branch changes need the user's go each time; deleting a merged branch does not.
 - The user's go for a PR or a merge covers the commits they saw. When commits are added afterwards, tell the user what changed and get a new go before merging or asking them to merge.
 - Merges into the main branch are squash merges. Merges between other branches are normal merge commits (`--no-ff`), never a rebase, squash or cherry-pick.
 - Commit with an explicit pathspec so a shared index cannot leak someone else's staged files into your commit.
-- Commit messages carry no self-attribution trailers.
 - Before git work beyond commit, push and merge (judging where branches stand, deleting branches, setting changes aside, restoring files, preparing a release), read `~/.agents/instructions/git.md`.
 
 # Reviews, commit messages and PR descriptions
 
-- Say what the change does, why it is needed when that is not obvious, and how it was checked. Describe the change as facts about the code; never tell the story of how it came about or report news about the project. Nothing else belongs; report the rest to the user in chat. Text a squash merge keeps is permanent history.
-- Before opening a PR that changes code, a helper with a fresh context reviews the diff, and every finding is fixed or closed with a reason. A PR that changes only docs or other text needs no review.
-- Before reviewing a change, answering review findings, or writing or editing a commit message, a PR title or a PR description, use the `preparing-changes-for-merge` skill: how findings are reported, the cap on review rounds, what stays out of the text, titles that trigger a release, getting the text through the shell intact.
+- Before committing, reviewing a change, answering findings, or writing or editing a commit message, PR title or PR description, use the `preparing-changes-for-merge` skill (commit sizing, fresh-context review, pre-PR scans, message and PR rules).
 
 # Dependencies, environment and product
 
@@ -81,14 +78,13 @@ Global defaults for how the agent works. Project-specific rules live in each pro
 
 # Code
 
-- No code comments that restate the code. Details: the `writing-code-comments` skill.
+- Code comments: the `writing-code-comments` skill.
 - Mechanical bulk rewrites touch only the lines they must. Do not reorder unrelated lines.
-- One owner per rule: never re-derive a check, policy, form or mapping that already exists; extract it the second time it is needed. Where shared code goes: the `building-backends` and `building-frontends` skills.
+- One owner per rule; architecture, duplication and where shared code goes: the `building-backends` and `building-frontends` skills (plus the matching stack skill).
 
 # Testing
 
-- Default test scope: unit tests for functions and methods. For integration, component or end-to-end tests, ask the user which levels to write unless the project's conventions already say. Details: the `writing-tests` skill.
-- Unit tests touch no database or other infrastructure and run after each significant chunk of work. Integration tests run with them before a PR merges. End-to-end tests run only when the user asks. Details: the `writing-tests` skill.
+- Test scope, levels (unit, integration, end-to-end), when each runs, fakes and running gates: the `writing-tests` skill.
 
 # Helper agents
 
