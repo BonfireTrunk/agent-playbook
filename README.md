@@ -12,19 +12,19 @@ Install skills with the [`skills`](https://github.com/vercel-labs/skills) CLI. P
 
 ```bash
 # Preview available skills without installing
-bunx skills add BonfireTrunk/agent-playbook --list
+bunx skills add bonfirecraft/agent-playbook --list
 
 # Interactive global install (choose which skills and agents)
-bunx skills add BonfireTrunk/agent-playbook -g
+bunx skills add bonfirecraft/agent-playbook -g
 
 # Install all skills globally for specific agents without prompts
-bunx skills add BonfireTrunk/agent-playbook -g -s '*' -a claude-code -a codex -a antigravity -y
+bunx skills add bonfirecraft/agent-playbook -g -s '*' -a claude-code -a codex -a antigravity -y
 
 # Install all skills globally for all supported agents without prompts
-bunx skills add BonfireTrunk/agent-playbook -g --all
+bunx skills add bonfirecraft/agent-playbook -g --all
 
 # Install one skill for one agent without prompts
-bunx skills add BonfireTrunk/agent-playbook -g -s writing-tests -a claude-code -y
+bunx skills add bonfirecraft/agent-playbook -g -s writing-tests -a claude-code -y
 ```
 
 ### Managing installed skills
@@ -35,16 +35,16 @@ bunx skills list -g
 bunx skills check
 
 # Update only skills from this repo (leaves third-party skills alone)
-bunx skills update -g --source BonfireTrunk/agent-playbook
+bunx skills update -g --source bonfirecraft/agent-playbook
 
 # Update and also install any new skills added to this repo
-bunx skills update -g --source BonfireTrunk/agent-playbook --discover
+bunx skills update -g --source bonfirecraft/agent-playbook --discover
 
 # Update specific skills by name
 bunx skills update -g writing-tests building-backends
 
 # Remove all skills installed from this repo
-bunx skills remove -g BonfireTrunk/agent-playbook
+bunx skills remove -g bonfirecraft/agent-playbook
 ```
 
 ### How agents discover installed skills
@@ -84,7 +84,7 @@ read on demand (environment, git, product). Skills link to them by their install
 `~/.agents/`, so link (or copy) them there from a clone:
 
 ```bash
-git clone https://github.com/BonfireTrunk/agent-playbook.git
+git clone https://github.com/bonfirecraft/agent-playbook.git
 mkdir -p ~/.agents
 
 # Option A: symlink (stays current when you `git pull` the clone)
@@ -170,7 +170,7 @@ bunx skills add . --list
 git diff --check main...HEAD
 ```
 
-The `preparing-changes-for-merge` skill describes the review and the commit and PR text. Once merged to `main` on GitHub, anyone can install new or updated skills directly with `bunx skills add BonfireTrunk/agent-playbook -g` or `bunx skills update -g --source BonfireTrunk/agent-playbook --discover`.
+The `preparing-changes-for-merge` skill describes the review and the commit and PR text. Once merged to `main` on GitHub, anyone can install new or updated skills directly with `bunx skills add bonfirecraft/agent-playbook -g` or `bunx skills update -g --source bonfirecraft/agent-playbook --discover`.
 
 ## Licence
 
